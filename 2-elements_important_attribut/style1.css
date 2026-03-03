@@ -1,0 +1,13 @@
+body{
+    color: rgb(143, 28, 28);
+    font-family: Arial, sans-serif;
+}
+
+#titre{
+    color: blue;
+    text-align: center;
+}
+
+video{
+    width: 300px;
+}

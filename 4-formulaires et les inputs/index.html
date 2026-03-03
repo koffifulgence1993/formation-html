@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Formulaire de contact">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="formulaire.css" />
+    <title>Formulaire</title>
+</head>
+<body>
+    <form>
+        <label for="name">Nom: </label>
+        <input required type="text" autocomplete="off" id="name" name="name" placeholder="Votre nom" maxlength="20">
+
+        <label for="matiere">Matière: </label>
+        <input required  pattern="geo|math|physique" type="text" id="matiere" name="matiere" placeholder="Votre matière préférée">
+
+
+        <label for="email">E-mail</label>
+        <input required type="email" id="email" name="email" placeholder="Votre email">
+        
+        <label for="password">password</label>
+        <input required minlength="8" maxlength="20" name="password" id="password">
+        <input type="date" name="date" id="date">
+        <input type="color" name="color" id="color">
+        <input type="range" name="range" id="range">
+        <input type="checkbox" name="checkbox" id="checkbox" checked disabled>
+        <input type="radio" name="radio" id="radio1">
+        <input type="radio" name="radio" id="radio2">
+        <input type="file" name="file" id="file">
+        <input type="number" name="number" id="number">
+
+        <label for="message">Message</label>
+        <textarea name="message" id="message" placeholder="Votre message"></textarea>
+        <button type="submit">Valider le formulaire</button>
+
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

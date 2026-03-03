@@ -1,0 +1,26 @@
+input, textarea,select {
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+form{
+    background-color: rgb(204, 213, 213);
+    padding: 20px;
+    margin: 20px auto 0px;
+    max-width: 400px;
+}
+
+textarea{
+    min-height: 75px;
+}
+
+input:invalid{
+    border: 2px solid red;
+}
+
+
+input:valid{
+    border: 2px solid green;
+}

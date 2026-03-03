@@ -1,0 +1,27 @@
+
+form{
+    background: bisque;
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    border-radius: 10px;
+   
+}
+input, textarea {
+   padding: 20px;
+    max-width: 400px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+    border-radius: 15px;
+}
+
+textarea{
+    min-height: 75px;
+}
+
+input:invalid{
+    border: 2px solid red;
+}
+
+input:valid{
+    border: 2px solid green;
+}

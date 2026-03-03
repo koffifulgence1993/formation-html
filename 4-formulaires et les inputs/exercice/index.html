@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulaire</title>
+</head>
+<body>
+    <form>
+        <label for="nom">Votre nom</label>
+        <input required maxlength="28" type="text" id="nom" name="nom" placeholder="Votre nom">
+        
+        <label for="numero">Numéro de téléphone</label>
+        <input required maxlength="20" type="number" id="numero" name="numero" placeholder="Votre numéro de téléphone">
+    
+        <label for="email">Votre email</label>
+        <input required maxlength="44" type="email" name="email" id="email" placeholder="Votre adresse email">
+    
+        <label for="selections">Quel cursus voulez-vous suivre?</label> <br>
+        <select name="selection" id="selections">
+            <option value="frontEnd">Front-End</option><br>
+            <option value="backEnd">Back-End</option><br>
+            <option value="fullStack">Full-Stack</option><br>
+            <option value="uxUi">UX/UI</option><br>
+            <option value="cybersecurité">Cybersecurité</option><br>
+            <option value="logiciel">Logiciel</option><br>
+        </select><br>
+
+        <label for="message">Voulez-vous vous inscrire à la newsletter?</label>
+        <input type="checkbox" id="message" name="message">
+    
+        <label for="textearea">Un mot à nous dire ?</label>
+        <textarea name="textarea" id=""></textarea>
+        <button>Envoyer</button>
+    </form>
+    
+</body>
+</html>
